@@ -1,3 +1,4 @@
+import Classes from "./components/Classes/Classes.jsx";
 import Hero from "./components/Hero.jsx";
 import Memberships from "./components/Memberships/Memberships.jsx";
 
@@ -11,6 +12,7 @@ const App = () => {
       <main>
         <Hero />
         <Memberships />
+        <Classes />
       </main>
     </>
   );
