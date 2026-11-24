@@ -1,0 +1,36 @@
+.classes {
+    background-color: var(--color-bg-alt);
+    color: var(--color-text);
+    padding: 8rem 2rem;
+}
+
+.classes__title {
+    text-align: center;
+    font-size: clamp(2.8rem, 4vw, 4rem);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.classes__description {
+    text-align: center;
+    font-size: 1.8rem;
+    color: var(--color-text-muted);
+    max-width: 60rem;
+    margin: 0 auto 4rem;
+    line-height: 1.6;
+}
+
+.classes__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .classes__grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem;
+    }
+}

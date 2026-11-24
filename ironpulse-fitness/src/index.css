@@ -1,4 +1,3 @@
-
 /* =========================
    Google Fonts
 ========================= */
@@ -9,6 +8,7 @@
 ========================= */
 :root {
   --color-bg: #1b2330;
+  --color-bg-alt: #141c28;
   --color-surface: #283241;
   --color-accent: #ff6b35;
   --color-accent-hover: #e85a2a;
