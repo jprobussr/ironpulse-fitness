@@ -8,8 +8,8 @@ const fitnessClasses = [
     description:
       'Build muscle, increase strength, and improve overall fitness.',
     level: 'All Levels',
-    image: '/images/strength.jpg',
-    alt: 'Person lifting dumbbells in a gym',
+    image: `${import.meta.env.BASE_URL}images/strength.png`,
+    alt: 'Woman performing a seated dumbbell curl at IronPulse Fitness',
   },
   {
     id: 2,
@@ -17,16 +17,16 @@ const fitnessClasses = [
     description:
       'Burn calories and improve endurance with high-intensity interval training.',
     level: 'Intermediate',
-    image: '/images/hiit.jpg',
-    alt: 'Group participating in a high-intensity workout',
+    image: `${import.meta.env.BASE_URL}images/hiit.png`,
+    alt: 'Man performing battle rope exercises at IronPulse Fitness',
   },
   {
     id: 3,
     name: 'Yoga',
     description: 'Improve flexibility, balance, and mental focus.',
     level: 'All Levels',
-    image: '/images/yoga.jpg',
-    alt: 'Person practicing yoga on a mat',
+    image: `${import.meta.env.BASE_URL}images/yoga.png`,
+    alt: 'Woman performing a cobra yoga pose on an exercise mat',
   },
   {
     id: 4,
@@ -34,8 +34,8 @@ const fitnessClasses = [
     description:
       'Boost cardiovascular endurance with energetic indoor cycling sessions.',
     level: 'All Levels',
-    image: '/images/cycling.jpg',
-    alt: 'People riding stationary bikes in a cycling studio',
+    image: `${import.meta.env.BASE_URL}images/cycling.png`,
+    alt: 'Man riding a stationary exercise bike at IronPulse Fitness',
   },
 ];
 
