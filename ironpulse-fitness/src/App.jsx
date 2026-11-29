@@ -3,6 +3,7 @@ import Hero from "./components/Hero.jsx";
 import Memberships from "./components/Memberships/Memberships.jsx";
 
 import Navbar2 from "./components/Navbar2.jsx";
+import Trainers from "./components/Trainers/Trainers.jsx";
 
 const App = () => {
   return (
@@ -13,6 +14,7 @@ const App = () => {
         <Hero />
         <Memberships />
         <Classes />
+        <Trainers />
       </main>
     </>
   );
