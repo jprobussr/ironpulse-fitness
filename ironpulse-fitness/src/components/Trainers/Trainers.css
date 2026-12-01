@@ -1,0 +1,29 @@
+.trainers {
+  background-color: var(--color-bg);
+  padding: 6rem 2rem;
+}
+
+.trainers__title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--color-text);
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.trainers__description {
+    font-size: 1.6rem;
+    color: var(--color-text-muted);
+    line-height: 1.6;
+    text-align: center;
+    max-width: 60rem;
+    margin: 0 auto 4rem;
+}
+
+.trainers__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
