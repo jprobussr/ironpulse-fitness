@@ -6,6 +6,16 @@
   overflow: hidden;
   display: flex;
   flex-direction: column;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.trainer-card:hover {
+  transform: translateY(4px);
+  border-color: var(--color-accent);
+  box-shadow: 0 0.8rem 2.4rem rgba(255, 107, 53, 0.15);
 }
 
 .trainer-card__image {
@@ -63,11 +73,39 @@
 }
 
 .trainer-card__certification {
-    background-color: var(--color-bg);
-    color: var(--color-accent);
-    font-size: 1.2rem;
-    font-weight: 600;
-    padding: 0.5rem 1rem;
-    border: 1px solid var(--color-accent);
-    border-radius: var(--radius-sm);
+  background-color: var(--color-bg);
+  color: var(--color-accent);
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trainer-card {
+    transition: none;
+  }
+
+  .trainer-card:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .trainer-card__content {
+    padding: 1.5rem;
+  }
+
+  .trainer-card__name {
+    font-size: 2rem;
+  }
+
+  .trainer-card__specialty {
+    font-size: 1.5rem;
+  }
+
+  .trainer-card__bio {
+    font-size: 1.5rem;
+  }
 }
