@@ -1,7 +1,6 @@
 import './Contact.css';
 import ContactInfo from './ContactInfo.jsx';
 
-
 const Contact = () => {
   return (
     <section className="contact" id="contact" aria-labelledby="contact-title">
