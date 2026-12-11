@@ -1,4 +1,5 @@
 import './Contact.css';
+import ContactForm from './ContactForm.jsx';
 import ContactInfo from './ContactInfo.jsx';
 
 const Contact = () => {
@@ -15,6 +16,7 @@ const Contact = () => {
         </p>
         <div className="contact__grid">
           <ContactInfo />
+          <ContactForm />
         </div>
       </div>
     </section>
