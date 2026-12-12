@@ -90,6 +90,18 @@
     outline-offset: 4px;
 }
 
+.contact-form__feedback {
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.6;
+    color: var(--color-text);
+    text-align: center;
+}
+
+.contact-form__feedback:empty {
+    margin-top: -2rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
     .contact-form__input,
      .contact-form__select,
@@ -116,5 +128,9 @@
 
     .contact-form__form {
         gap: 1.5rem;
+    }
+
+    .contact-form__feedback:empty {
+        margin-top: -1.5rem;
     }
 }

@@ -1,12 +1,52 @@
 import './ContactForm.css';
+import { useState } from 'react';
 
 const ContactForm = () => {
+  const [feedback, setFeedback] = useState('');
+  const [formData, setFormData] = useState({
+    fullName: '',
+    email: '',
+    subject: '',
+    message: '',
+  });
+
+  const handleChange = (event) => {
+    const { name, value } = event.target;
+
+    setFormData((prevFormData) => {
+      return {
+        ...prevFormData,
+        [name]: value,
+      };
+    });
+  };
+
+  const handleSubmit = (event) => {
+    event.preventDefault();
+
+    if (formData.fullName.trim() === '' || formData.message.trim() === '') {
+      setFeedback('Please enter a valid name and message.');
+      return;
+    }
+
+    setFeedback(
+      'Thank you! Your message passed validation. This is a demo form',
+    );
+
+    setFormData({
+      fullName: '',
+      email: '',
+      subject: '',
+      message: '',
+    });
+  };
+
   return (
     <section className="contact-form" aria-labelledby="contact-form-title">
       <h3 className="contact-form__title" id="contact-form-title">
         Send Us a Message
       </h3>
-      <form className="contact-form__form">
+      <form onSubmit={handleSubmit} className="contact-form__form">
         <div className="contact-form__group">
           <label htmlFor="full-name" className="contact-form__label">
             Full Name
@@ -16,6 +56,8 @@ const ContactForm = () => {
             id="full-name"
             name="fullName"
             className="contact-form__input"
+            value={formData.fullName}
+            onChange={handleChange}
             autoComplete="name"
             placeholder="Enter your full name"
             required
@@ -30,6 +72,8 @@ const ContactForm = () => {
             id="email"
             name="email"
             className="contact-form__input"
+            value={formData.email}
+            onChange={handleChange}
             placeholder="Enter your email address"
             autoComplete="email"
             required
@@ -44,7 +88,8 @@ const ContactForm = () => {
             id="subject"
             name="subject"
             className="contact-form__select"
-            defaultValue=""
+            value={formData.subject}
+            onChange={handleChange}
             required
           >
             <option value="" disabled>
@@ -66,6 +111,8 @@ const ContactForm = () => {
             name="message"
             id="message"
             className="contact-form__textarea"
+            value={formData.message}
+            onChange={handleChange}
             rows={5}
             required
             placeholder="How can we help you?"
@@ -75,6 +122,10 @@ const ContactForm = () => {
         <button className="contact-form__button" type="submit">
           Send Message
         </button>
+
+        <p className="contact-form__feedback" role="status">
+          {feedback}
+        </p>
       </form>
     </section>
   );
