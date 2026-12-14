@@ -1,5 +1,6 @@
 import Classes from './components/Classes/Classes.jsx';
 import Contact from './components/Contact/Contact.jsx';
+import Footer from './components/Contact/Footer.jsx';
 import Hero from './components/Hero.jsx';
 import Memberships from './components/Memberships/Memberships.jsx';
 
@@ -17,6 +18,7 @@ const App = () => {
         <Trainers />
         <Contact />
       </main>
+      <Footer />
     </>
   );
 };
