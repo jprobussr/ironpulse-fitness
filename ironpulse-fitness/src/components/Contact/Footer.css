@@ -1,0 +1,151 @@
+.footer {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  padding: 5rem 2rem 2rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.footer__container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.5fr 1fr;
+  gap: 3rem;
+  align-items: start;
+  margin-bottom: 4rem;
+}
+
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.footer__logo-icon {
+  width: 2.8rem;
+  height: 2.8rem;
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.footer__logo-text {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: 0.1rem;
+}
+
+.footer__description {
+  font-size: 1.5rem;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.footer__heading {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 1.5rem;
+}
+
+.footer__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.footer__link {
+  font-size: 1.5rem;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer__link:hover {
+    color: var(--color-accent);
+    text-decoration: underline;
+}
+
+.footer__link:focus-visible {
+    color: var(--color-accent);
+    outline: 2px solid var(--color-accent);
+    outline-offset: 0.4rem;
+    text-decoration: underline;
+}
+
+.footer__address {
+    font-style: normal;
+}
+
+.footer__contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    font-size: 1.5rem;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+    overflow-wrap: anywhere;
+}
+
+.footer__contact-icon {
+    width: 1.8rem;
+    height: 1.8rem;
+    color: var(--color-accent);
+    flex-shrink: 0;
+    margin-top: 0.3rem;
+}
+
+.footer__social-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.footer__social-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footer__social-icon {
+  width: 1.8rem;
+  height: 1.8rem;
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.footer__social-label {
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.footer__bottom {
+  border-top: 1px solid var(--color-border);
+  padding-top: 2rem;
+  text-align: center;
+}
+
+.footer__copyright {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+  margin: 0;
+}

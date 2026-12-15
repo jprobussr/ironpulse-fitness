@@ -1,5 +1,13 @@
 import './Footer.css';
-import { Dumbbell, MapPin, Phone, Mail } from 'lucide-react';
+import {
+  Dumbbell,
+  MapPin,
+  Phone,
+  Mail,
+  Users,
+  Camera,
+  Play,
+} from 'lucide-react';
 
 const quickLinks = [
   { id: 1, label: 'Home', href: '#home' },
@@ -9,7 +17,16 @@ const quickLinks = [
   { id: 5, label: 'Contact', href: '#contact' },
 ];
 
+const socialLinks = [
+  { id: 1, label: 'Facebook', icon: Users },
+  { id: 2, label: 'Instagram', icon: Camera },
+  { id: 3, label: 'YouTube', icon: Play },
+];
+
 const Footer = () => {
+  const currentYear = new Date().getFullYear();
+  
+
   return (
     <footer className="footer">
       <div className="footer__container">
@@ -67,8 +84,27 @@ const Footer = () => {
               </ul>
             </address>
           </div>
+
+          <div className="footer__socials">
+            <h2 className="footer__heading">Follow Us</h2>
+            <ul className="footer__social-links">
+              {socialLinks.map((social) => {
+                const { id, label, icon: Icon } = social;
+                return (
+                  <li className="footer__social-item" key={id}>
+                    <Icon className="footer__social-icon" aria-hidden="true" />
+                    <span className="footer__social-label">{label}</span>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
         </div>
-        <div className="footer__bottom"></div>
+        <div className="footer__bottom">
+          <p className="footer__copyright">
+            © {currentYear} IronPulse Fitness. All rights reserved.
+          </p>
+        </div>
       </div>
     </footer>
   );
